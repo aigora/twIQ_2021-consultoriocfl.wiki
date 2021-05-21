@@ -14,7 +14,14 @@ Si se elige la primera opción salen en pantalla las instrucciones como se muest
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion1.png)
 
 Los datos de los usuarios están recogidos en un vector de estructuras, siguiendo este modelo:
-![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/estructuras%20usuarios.png)
+`struct Usuario {`
+	`char nombre[N];`
+	`char primer_apellido[N];`
+	`char segundo_apellido[N];`
+	`char correo_electronico[N];	`
+	`char usuario[N];`
+	`char contrasennya[N];`
+`};`
 
 Los usuarios que no estén recogidos en dicho vector deberán registrarse para poder realizar el cuestionario, así como se muestra en la siguiente imagen:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion2.jpg)
@@ -25,4 +32,29 @@ Una vez el usuario se haya registrado, podrá iniciar sesión como se muestra en
 El usuario debe recordar el nombre que elige y su contraseña debido a que si decide iniciar sesión y es incorrecto alguno de los dos datos no podrá realizar el cuestionario, como ocurre en el siguiente ejemplo:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/error.png)
 Esta comparación para comprobar que el usuario y la contraseña ya han sido registrados anteriormente se hace mediante dos funciones, estas funciones sustituyen el uso de la librería string, las hemos ejecutado de la siguiente forma:
-![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/funciones.png)
+
+`int compararString(char cadena1[], char cadena2[]){`
+	`int resul = 0, i;`
+	
+	`if(longitudString(cadena1) != longitudString(cadena2)){`
+		`return 1;`
+	`}`
+	
+	`for(i = 0; i < longitudString(cadena1); i++){`
+		`if(cadena1[i] != cadena2[i]){`
+			`resul = 1;`
+		`}`
+	`}`
+	
+	`return resul;`
+`}`
+
+`int longitudString(char cadena[]) {`
+	`int longitud = 0;`
+	
+	`while(cadena[longitud] != '\0') {`
+		`longitud++;`
+	`}`
+	
+	`return longitud;`
+`}`
