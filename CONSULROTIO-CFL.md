@@ -9,5 +9,6 @@ Se trata de un cuestionario a través del cual te recomendamos algunas carreras 
 Al entrar al programa encontraras un menú de opciones:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/men%C3%BA.png)
 Este menú consta de 4 opciones:
+
 1- Instrucciones:
 
