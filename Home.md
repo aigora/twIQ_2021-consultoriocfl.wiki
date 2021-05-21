@@ -11,5 +11,5 @@ Al entrar al programa encontraras un menú de opciones:
 Este menú consta de 4 opciones:
 
 **-Opción 1: Instrucciones**
-
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion1.png)
 
