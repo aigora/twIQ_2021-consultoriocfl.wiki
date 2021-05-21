@@ -5,4 +5,6 @@ A través de esta Wiki te vamos a enseñar a usar nuestro programa para que no t
 Se trata de un cuestionario a través del cual te recomendamos algunas carreras universitarias acorde a tus gustos.
 
 Al entrar al programa encontraras un menú de opciones:
-![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/men%C3%BA.png)
+(foto)
+El menú consta de unas instrucciones 
+
