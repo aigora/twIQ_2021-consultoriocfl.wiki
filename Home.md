@@ -10,6 +10,6 @@ Al entrar al programa encontraras un menú de opciones:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/men%C3%BA.png)
 Este menú consta de 4 opciones:
 
-Si se elige la primera opción se muestran las instrucciones como se muestra a continuación:
+Si se elige la primera opción salen en pantalla las instrucciones como se muestra a continuación:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion1.png)
 
