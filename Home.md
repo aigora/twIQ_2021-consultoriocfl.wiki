@@ -19,7 +19,6 @@ Los datos de los usuarios están recogidos en un vector de estructuras, siguiend
 Los usuarios que no estén recogidos en dicho vector deberán registrarse para poder realizar el cuestionario, así como se muestra en la siguiente imagen:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion2.jpg)
 
-
 Una vez el usuario se haya registrado, podrá iniciar sesión como se muestra en la siguiente fotografía y comenzar el súper cuestionario:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion3.png)
 
