@@ -21,3 +21,4 @@ Los usuarios que no estén recogidos en dicho vector deberán registrarse para p
 
 
 Una vez el usuario se haya registrado, podrá iniciar sesión como se muestra en la siguiente fotografía y comenzar el súper cuestionario:
+https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion3.png
