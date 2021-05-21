@@ -22,3 +22,6 @@ Los usuarios que no estén recogidos en dicho vector deberán registrarse para p
 
 Una vez el usuario se haya registrado, podrá iniciar sesión como se muestra en la siguiente fotografía y comenzar el súper cuestionario:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion3.png)
+
+El usuario debe recordar el nombre que elige y su contraseña debido a que si decide iniciar sesión y es incorrecto alguno de los dos datos no podrá realizar el cuestionario, como ocurre en el siguiente ejemplo:
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/error.png)
