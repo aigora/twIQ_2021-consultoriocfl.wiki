@@ -15,3 +15,6 @@ Si se elige la primera opción salen en pantalla las instrucciones como se muest
 
 Los datos de los usuarios están recogidos en un vector de estructuras, siguiendo este modelo:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/estructuras%20usuarios.png)
+
+Los usuarios que no estén recogidos en dicho vector deberán registrarse para poder realizar el cuestionario, asi como se muestra en la siguiente imagen:
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion2.png)
