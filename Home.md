@@ -25,4 +25,4 @@ Una vez el usuario se haya registrado, podrá iniciar sesión como se muestra en
 El usuario debe recordar el nombre que elige y su contraseña debido a que si decide iniciar sesión y es incorrecto alguno de los dos datos no podrá realizar el cuestionario, como ocurre en el siguiente ejemplo:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/error.png)
 Esta comparación para comprobar que el usuario y la contraseña ya han sido registrados anteriormente se hace mediante dos funciones, estas funciones sustituyen el uso de la librería string, las hemos ejecutado de la siguiente forma:
-![] 
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/funciones.png)
