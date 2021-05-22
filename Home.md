@@ -76,3 +76,6 @@ Aquí podemos ver el de la modalidad de CIENCIAS
 
 Después, observamos el de la modalidad de HUMANIDADES Y CIENCIAS SOCIALES
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Diagramas%20de%20flujo/Diagrama%20Preguntas%20opcion2.png)
+
+Y por último, podemos ver el diagrama de la modalidad de ARTES
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Diagramas%20de%20flujo/Diagrama%20Preguntas%20opcion3.png)
