@@ -65,5 +65,7 @@ Una vez el usuario haya iniciado sesión podrá empezar a contestar el cuestiona
 Una vez elegida la modalidad, se le harán una serie de preguntas en las que el usuario deberá responder con un si o no, como se muestra en la imagen adjunta:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/elegircarrera.png)
 
-En la imagen anterior también podemos observar que una vez contestado si o no, va a obtener una posible carrera que puede estudiar y se adapta muy bien a sus aptitudes.
+En la imagen anterior también podemos observar que una vez contestado si o no, el usuario va a obtener una posible carrera que puede estudiar y se adapta muy bien a sus aptitudes.
+
 Posteriormente, adjuntamos los diagramas de flujo de las tres modalidades diferentes con sus correspondientes preguntas:
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Diagramas%20de%20flujo/Diagrama%20Preguntas%20opcion1.png)
