@@ -61,3 +61,6 @@ Esta comparación para comprobar que el usuario y la contraseña ya han sido reg
 
 Una vez el usuario haya iniciado sesión podrá empezar a contestar el cuestionario. Lo primero que debe elegir es la modalidad que mejor se adapte a él:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion3.png)
+
+Una vez elegida la modalidad, se le harán una serie de preguntas en las que el usuario deberá responder con un si o no, como se muestra en la imagen adjunta:
+
