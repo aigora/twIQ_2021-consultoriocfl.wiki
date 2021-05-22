@@ -6,6 +6,9 @@ Si estas acabando bachillerato y no sabes que estudiar después, ¡este cuestion
 A través de esta Wiki te vamos a enseñar a usar nuestro programa para que no tengas ningún problema con él. 
 Se trata de un cuestionario a través del cual te recomendamos algunas carreras universitarias acorde a tus gustos.
 
+En primer lugar, te dejamos un diagrama de flujo del programa para que puedas ver de qué trata y cómo funciona realmente:
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/DiagramaCLF.png)
+
 Al entrar al programa encontraras un menú de opciones:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/men%C3%BA.png)
 Este menú consta de 4 opciones:
