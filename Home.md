@@ -60,4 +60,4 @@ Esta comparación para comprobar que el usuario y la contraseña ya han sido reg
 `}`
 
 Una vez el usuario haya iniciado sesión podrá empezar a contestar el cuestionario. Lo primero que debe elegir es la modalidad que desee:
- 
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion3.png)
