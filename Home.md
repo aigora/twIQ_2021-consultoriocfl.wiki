@@ -58,3 +58,6 @@ Esta comparación para comprobar que el usuario y la contraseña ya han sido reg
 	
 	`return longitud;`
 `}`
+
+Una vez el usuario haya iniciado sesión podrá empezar a contestar el cuestionario. Lo primero que debe elegir es la modalidad que desee:
+ 
