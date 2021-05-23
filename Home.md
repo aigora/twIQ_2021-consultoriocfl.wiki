@@ -17,6 +17,7 @@ Si se elige la primera opción salen en pantalla las instrucciones como se muest
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion1.png)
 
 Los datos de los usuarios están recogidos en un vector de estructuras, siguiendo este modelo:
+
 `struct Usuario {
 	char nombre[N];
 	char primer_apellido[N];
