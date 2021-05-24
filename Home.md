@@ -83,4 +83,5 @@ Después, observamos el de la modalidad de HUMANIDADES Y CIENCIAS SOCIALES
 Y por último, podemos ver el diagrama de la modalidad de ARTES
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Diagramas%20de%20flujo/Diagrama%20Preguntas%20opcion3.png)
 
+Por ultimo, en el menú de opciones encontramos la opción 4, por la que todos los usuarios deberán pasar al terminar el cuestionario, de esta manera se guardaran sus datos en el fichero llamado usuario.txt, y tras el mensaje de despedida el programa se acaba.
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion4.png)
