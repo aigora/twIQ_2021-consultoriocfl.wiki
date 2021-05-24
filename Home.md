@@ -1,6 +1,6 @@
 **BIENVENIDO AL CUESTIONARIO CFL**
 
-Si estas acabando bachillerato y no sabes que estudiar después, ¡este cuestionario esta pensado para ti! 
+Si estás acabando bachillerato y no sabes que estudiar después, ¡este cuestionario está pensado para ti! 
 ![logo](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/logo.png)
 
 A través de esta Wiki te vamos a enseñar a usar nuestro programa para que no tengas ningún problema con él. 
@@ -82,3 +82,5 @@ Después, observamos el de la modalidad de HUMANIDADES Y CIENCIAS SOCIALES
 
 Y por último, podemos ver el diagrama de la modalidad de ARTES
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Diagramas%20de%20flujo/Diagrama%20Preguntas%20opcion3.png)
+
+![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion4.png)
