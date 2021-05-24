@@ -14,6 +14,7 @@ Al entrar al programa encontraras un menú de opciones:
 Este menú consta de 4 opciones:
 
 * Si se elige la primera opción salen en pantalla las instrucciones como se muestra a continuación:
+
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion1.png)
 
 Los datos de los usuarios están recogidos en un vector de estructuras, siguiendo este modelo:
@@ -29,10 +30,10 @@ Los datos de los usuarios están recogidos en un vector de estructuras, siguiend
 
 `};`
 
-Los usuarios que no estén recogidos en dicho vector deberán registrarse para poder realizar el cuestionario, así como se muestra en la siguiente imagen:
+* Los usuarios que no estén recogidos en dicho vector deberán registrarse para poder realizar el cuestionario, así como se muestra en la siguiente imagen:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion2.jpg)
 
-Una vez el usuario se haya registrado, podrá iniciar sesión como se muestra en la siguiente fotografía y comenzar el súper cuestionario:
+* Una vez el usuario se haya registrado, podrá iniciar sesión como se muestra en la siguiente fotografía y comenzar el súper cuestionario:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion3.png)
 
 El usuario debe recordar el nombre que elige y su contraseña debido a que si decide iniciar sesión y es incorrecto alguno de los dos datos no podrá realizar el cuestionario, como ocurre en el siguiente ejemplo:
@@ -65,23 +66,23 @@ Esta comparación para comprobar que el usuario y la contraseña ya han sido reg
 	`return longitud;`
 `}`
 
-Una vez el usuario haya iniciado sesión podrá empezar a contestar el cuestionario. Lo primero que debe elegir es la modalidad que mejor se adapte a él:
+* Una vez el usuario haya iniciado sesión podrá empezar a contestar el cuestionario. Lo primero que debe elegir es la modalidad que mejor se adapte a él:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion3.png)
 
-Una vez elegida la modalidad, se le harán una serie de preguntas en las que el usuario deberá responder con un si o no, como se muestra en la imagen adjunta:
+* Una vez elegida la modalidad, se le harán una serie de preguntas en las que el usuario deberá responder con un si o no, como se muestra en la imagen adjunta:
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/elegircarrera.jpg)
 
 En la imagen anterior también podemos observar que una vez contestado si o no, el usuario va a obtener una posible carrera que puede estudiar y se adapta muy bien a sus aptitudes.
 
 Posteriormente, adjuntamos los diagramas de flujo de las tres modalidades diferentes con sus correspondientes preguntas:
-Aquí podemos ver el de la modalidad de CIENCIAS
+* Aquí podemos ver el de la modalidad de CIENCIAS
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Diagramas%20de%20flujo/Diagrama%20Preguntas%20opcion1.png)
 
-Después, observamos el de la modalidad de HUMANIDADES Y CIENCIAS SOCIALES
+* Después, observamos el de la modalidad de HUMANIDADES Y CIENCIAS SOCIALES
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Diagramas%20de%20flujo/Diagrama%20Preguntas%20opcion2.png)
 
-Y por último, podemos ver el diagrama de la modalidad de ARTES
+* Y por último, podemos ver el diagrama de la modalidad de ARTES
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Diagramas%20de%20flujo/Diagrama%20Preguntas%20opcion3.png)
 
-Por ultimo, en el menú de opciones encontramos la opción 4, por la que todos los usuarios deberán pasar al terminar el cuestionario, de esta manera se guardaran sus datos en el fichero llamado usuario.txt, y tras el mensaje de despedida el programa se acaba.
+* Por ultimo, en el menú de opciones encontramos la opción 4, por la que todos los usuarios deberán pasar al terminar el cuestionario, de esta manera se guardaran sus datos en el fichero llamado usuario.txt, y tras el mensaje de despedida el programa se acaba.
 ![](https://github.com/aigora/twIQ_2021-consultoriocfl/blob/master/Wiki/opcion4.png)
